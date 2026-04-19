@@ -10,17 +10,18 @@ import jakarta.persistence.Id;
 import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
 import lombok.AllArgsConstructor;
-import lombok.Data;
+import lombok.Getter;
 import lombok.NoArgsConstructor;
+import lombok.Setter;
 
-import java.awt.print.Book;
 import java.util.ArrayList;
 import java.util.List;
 
 @Entity
 @Table(name = "authors")
-@Data
 @NoArgsConstructor
+@Getter
+@Setter
 @AllArgsConstructor
 public class Author {
 
