@@ -1,0 +1,87 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003
+      author: library-team
+      changes:
+        - insert:
+            tableName: authors
+            columns:
+              - column: { name: first_name, value: "Джошуа" }
+              - column: { name: last_name, value: "Блох" }
+        - insert:
+            tableName: authors
+            columns:
+              - column: { name: first_name, value: "Роберт" }
+              - column: { name: last_name, value: "Мартин" }
+        - insert:
+            tableName: authors
+            columns:
+              - column: { name: first_name, value: "Эрик" }
+              - column: { name: last_name, value: "Эванс" }
+        - insert:
+            tableName: authors
+            columns:
+              - column: { name: first_name, value: "Мартин" }
+              - column: { name: last_name, value: "Фаулер" }
+        - insert:
+            tableName: authors
+            columns:
+              - column: { name: first_name, value: "Кэти" }
+              - column: { name: last_name, value: "Сьерра" }
+
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: title, value: "Effective Java" }
+              - column: { name: publication_date, value: "2018-01-01" }
+              - column: { name: pages, value: 416 }
+              - column: { name: author_id, value: 1 }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: title, value: "Clean Code" }
+              - column: { name: publication_date, value: "2008-08-01" }
+              - column: { name: pages, value: 464 }
+              - column: { name: author_id, value: 2 }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: title, value: "Domain-Driven Design" }
+              - column: { name: publication_date, value: "2003-08-22" }
+              - column: { name: pages, value: 560 }
+              - column: { name: author_id, value: 3 }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: title, value: "Refactoring" }
+              - column: { name: publication_date, value: "2018-11-19" }
+              - column: { name: pages, value: 448 }
+              - column: { name: author_id, value: 4 }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: title, value: "Head First Java" }
+              - column: { name: publication_date, value: "2005-02-09" }
+              - column: { name: pages, value: 688 }
+              - column: { name: author_id, value: 5 }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: title, value: "Java Concurrency in Practice" }
+              - column: { name: publication_date, value: "2006-05-09" }
+              - column: { name: pages, value: 384 }
+              - column: { name: author_id, value: 1 }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: title, value: "The Clean Coder" }
+              - column: { name: publication_date, value: "2011-05-04" }
+              - column: { name: pages, value: 256 }
+              - column: { name: author_id, value: 2 }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: title, value: "Patterns of Enterprise Application Architecture" }
+              - column: { name: publication_date, value: "2002-11-15" }
+              - column: { name: pages, value: 560 }
+              - column: { name: author_id, value: 4 }
